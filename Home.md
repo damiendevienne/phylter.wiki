@@ -16,6 +16,10 @@ remotes::install_github("damiendevienne/phylter")
 library("phylter")
 ```
 
+
+
 > Note: phylter requires R version > 4.0, otherwise it cannot be installed. Also, R uses the GNU Scientific Library. On Ubuntu, this can be installed prior to the installation of the phylter package by typing `sudo apt install libgsl-dev` in a terminal. 
 
 
+
+![man/figures/method_new4.png](man/figures/method_new4.png)
