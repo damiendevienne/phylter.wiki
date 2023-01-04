@@ -1,4 +1,4 @@
-https://github.com/damiendevienne/phylter/blob/master/man/figures/2WR.png
+![https://github.com/damiendevienne/phylter/blob/master/man/figures/2WR.png](https://github.com/damiendevienne/phylter/blob/master/man/figures/2WR.png)
 
 
 ## Installation
