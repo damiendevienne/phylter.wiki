@@ -1,3 +1,6 @@
+https://github.com/damiendevienne/phylter/blob/master/man/figures/2WR.png
+
+
 ## Installation
 **phylter** is not yet on CRAN (deposit in process). To install the development version:    
 
